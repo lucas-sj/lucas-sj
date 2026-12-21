@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7AA2F7,50:BB9AF7,100:7DCFFF&height=150&section=header&text=Lucas%20Marcelo&fontSize=46&fontColor=1A1B27&fontAlignY=38&desc=Desenvolvedor%20FullStack%20%7C%20Python%20%26%20Django&descSize=16&descAlignY=60&descColor=1A1B27" width="100%" alt="header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7AA2F7,50:BB9AF7,100:7DCFFF&height=150&section=header&text=Lucas%20Marcelo&fontSize=46&fontColor=1A1B27&fontAlignY=38&desc=Desenvolvedor%20FullStack%20%7C%20Python%20e%20Django&descSize=16&descAlignY=60&descColor=1A1B27" width="100%" alt="header" />
 
 <div align="center">
 
