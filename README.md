@@ -21,6 +21,19 @@ Tenho conhecimento em HTML, CSS, JavaScript, React, Java e PHP, além de templat
 
 <br>
 
+## 📊 Estatísticas
+
+<div align="center">
+
+<img height="195" src="https://github-readme-stats.vercel.app/api?username=lucas-sj&show_icons=true&theme=tokyonight&hide_border=true&border_radius=10&locale=pt-br&count_private=true" alt="GitHub stats" />
+<img height="195" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lucas-sj&langs_count=8&hide=procfile&theme=tokyonight&hide_border=true&border_radius=10&custom_title=Linguagens%20mais%20usadas" alt="Linguagens mais usadas" />
+
+<img src="https://streak-stats.demolab.com/?user=lucas-sj&theme=tokyonight&hide_border=true&border_radius=10&locale=pt_BR" alt="GitHub streak" />
+
+</div>
+
+<br>
+
 ## 🛠 Tech Stack
 
 ### 💻 Linguagens
@@ -47,19 +60,6 @@ Tenho conhecimento em HTML, CSS, JavaScript, React, Java e PHP, além de templat
 ![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 ![Confluence](https://img.shields.io/badge/Confluence-172B4D?style=for-the-badge&logo=confluence&logoColor=white)
-
-<br>
-
-## 📊 Estatísticas
-
-<div align="center">
-
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=lucas-sj&show_icons=true&theme=tokyonight&hide_border=true&border_radius=10&locale=pt-br&include_all_commits=true&count_private=true" alt="GitHub stats" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lucas-sj&layout=compact&langs_count=8&hide=procfile&theme=tokyonight&hide_border=true&border_radius=10&custom_title=Linguagens%20mais%20usadas" alt="Linguagens mais usadas" />
-
-<img src="https://streak-stats.demolab.com/?user=lucas-sj&theme=tokyonight&hide_border=true&border_radius=10&locale=pt_BR" alt="GitHub streak" />
-
-</div>
 
 <br>
 
